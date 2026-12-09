@@ -11,7 +11,7 @@
 
 </div>
 
-Software engineer, 5 years, ex-Amazon and ex-New York Times. Distributed backend systems in Go, full-stack TypeScript and React, and developer tools.
+Software engineer with five years of experience, previously at Amazon and The New York Times. Distributed backend systems in Go, full-stack TypeScript and React, and developer tools.
 
 Most of my production work lives in private company repos. What is public here is what I have built since June 2026.
 
@@ -21,30 +21,40 @@ Most of my production work lives in private company repos. What is public here i
 <tr>
 <td width="50%" valign="top">
 
+<img src="./assets/cards/toolkit.png" alt="Illustration of a workbench with a screwdriver and pliers" width="100%" />
+
 ### 🧰 [alex-tong-toolkit](https://github.com/alextongme/alex-tong-toolkit)
 
-An open-source Claude Code toolkit, installable as a plugin marketplace with versioned updates. A CLAUDE.md auditor that scores a repo's agent instructions out of 11, a session-restart skill, a skill-run hook, and a status line that warns before context runs out.
+Open-source Claude Code tools, installable through a versioned plugin marketplace: an auditor, session-restart skill, skill-run hook and context-aware status line.
 
 [What each tool does](https://alextong.me/toolkit?utm_source=github&utm_medium=bio&utm_campaign=evergreen&utm_content=post-body)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://youtu.be/YD4PVx3ygDQ"><img src="https://img.youtube.com/vi/YD4PVx3ygDQ/maxresdefault.jpg" alt="Video: Your auto-generated CLAUDE.md is worse than no file at all" width="100%" /></a>
+<img src="./assets/cards/claude-md-audit.png" alt="Illustration of a CLAUDE.md document under a magnifying glass" width="100%" />
 
-The video the toolkit's auditor came from.
+### 🔍 [CLAUDE.md audit](https://alextong.me/toolkit/claude-md-audit?utm_source=github&utm_medium=bio&utm_campaign=evergreen&utm_content=post-body)
+
+Scores every `CLAUDE.md` and `.claude/rules` file out of 11, flags stale or duplicated instructions, and names the exact lines to cut. Read-only during the audit.
+
+[Watch the source video](https://youtu.be/YD4PVx3ygDQ)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+<img src="./assets/cards/seo-ai-visibility.png" alt="Illustration of a website report under a magnifying glass" width="100%" />
+
 ### 🔎 [SEO and AI-visibility audit](https://github.com/alextongme/alex-tong-toolkit/tree/main/seo-audit)
 
-Two Claude Code skills on zero-dependency Node.js. Reports which AI crawlers a site admits, crawls its sitemap and freezes dated before/after snapshots. Run for 15 businesses.
+Two zero-dependency Node.js skills that report which AI crawlers a site admits, crawl its sitemap and freeze dated before/after snapshots. Run for 15 businesses.
 
 </td>
 <td width="50%" valign="top">
+
+<img src="./assets/cards/alextong-me.jpg" alt="Screenshot of the alex tong website home page" width="100%" />
 
 ### 🌐 [alextong.me](https://alextong.me/?utm_source=github&utm_medium=bio&utm_campaign=evergreen&utm_content=post-body)
 
