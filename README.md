@@ -4,8 +4,8 @@
 
 <p>
 <a href="https://alextong.me/?utm_source=github&utm_medium=bio&utm_campaign=evergreen&utm_content=post-body"><img src="https://img.shields.io/badge/alextong.me-EF5B2A?style=for-the-badge" alt="alextong.me" /></a>
-<a href="https://www.linkedin.com/in/alextongme"><img src="https://img.shields.io/badge/LinkedIn-173E35?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="https://www.youtube.com/@alextongme"><img src="https://img.shields.io/badge/YouTube-173E35?style=for-the-badge" alt="YouTube" /></a>
+<a href="https://www.linkedin.com/in/alextongme"><img src="https://img.shields.io/badge/LinkedIn-1B3E60?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.youtube.com/@alextongme"><img src="https://img.shields.io/badge/YouTube-1B3E60?style=for-the-badge" alt="YouTube" /></a>
 <a href="mailto:alextongme@gmail.com"><img src="https://img.shields.io/badge/Email-252521?style=for-the-badge" alt="Email" /></a>
 </p>
 

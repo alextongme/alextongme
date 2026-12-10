@@ -11,5 +11,5 @@
     <path d="M704 52H739V59C746 54 756 50 766 50C793 50 813 67 813 94V158H778V105C778 90 773 81 760 81C747 81 739 90 739 105V158H704Z"/>
     <path d="M906 58C897 53 887 50 876 50C847 50 825 72 825 100C825 130 846 152 876 152C887 152 897 149 906 144V150C906 164 897 172 881 172C869 172 860 168 852 159L826 179C839 196 858 204 882 204C919 204 942 183 942 149V52H906ZM885 80C872 80 861 89 861 102C861 115 872 123 885 123C898 123 908 115 908 102C908 89 898 80 885 80Z"/>
   </g></g></g>
-<text x="90" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" letter-spacing="0.5" fill="#173E35" fill-opacity="0.82"><tspan fill="#EF5B2A">//</tspan> software engineer  ·  go, typescript, developer tools  ·  los angeles</text>
+<text x="90" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" letter-spacing="0.5" fill="#1B3E60" fill-opacity="0.82"><tspan fill="#EF5B2A">//</tspan> software engineer  ·  go, typescript, developer tools  ·  los angeles</text>
 </svg>
