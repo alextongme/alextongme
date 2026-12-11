@@ -13,7 +13,7 @@
 
 Software engineer with five years of experience, previously at Amazon and The New York Times. Distributed backend systems in Go, full-stack TypeScript and React, and developer tools.
 
-Most of my production work lives in private company repos. What is public here is what I have built since June 2026.
+Most of my production work lives in private company repos. What is public here is what I have built throughout the years.
 
 ## 🦏 Recent work
 
