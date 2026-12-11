@@ -25,7 +25,7 @@ Most of my production work lives in private company repos. What is public here i
 
 ### 🧰 [alex-tong-toolkit](https://github.com/alextongme/alex-tong-toolkit)
 
-Open-source Claude Code tools, installable through a versioned plugin marketplace: an auditor, session-restart skill, skill-run hook and context-aware status line.
+Open-source Claude Code tools, installable through a versioned plugin marketplace: two auditors, a can-I-close-this check, a session-restart skill, a skill-run hook and a context-aware status line.
 
 [What each tool does](https://alextong.me/toolkit?utm_source=github&utm_medium=bio&utm_campaign=evergreen&utm_content=post-body)
 
