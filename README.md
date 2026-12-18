@@ -25,7 +25,7 @@ Most of my production work lives in private company repos. What is public here i
 
 ### 🧰 [alex-tong-toolkit](https://github.com/alextongme/alex-tong-toolkit)
 
-Open-source Claude Code tools, installable through a versioned plugin marketplace: two auditors, a can-I-close-this check, a session-restart skill, a skill-run hook and a context-aware status line.
+Open-source Claude Code tools, installable through a versioned plugin marketplace: three auditors, a can-I-close-this check, a session-restart skill and a context-aware status line. Seven also run in Codex and the ChatGPT desktop app.
 
 [What each tool does](https://alextong.me/toolkit?utm_source=github&utm_medium=bio&utm_campaign=evergreen&utm_content=post-body)
 
@@ -36,7 +36,7 @@ Open-source Claude Code tools, installable through a versioned plugin marketplac
 
 ### 🔍 [CLAUDE.md audit](https://alextong.me/toolkit/claude-md-audit?utm_source=github&utm_medium=bio&utm_campaign=evergreen&utm_content=post-body)
 
-Scores every `CLAUDE.md` and `.claude/rules` file out of 11, flags stale or duplicated instructions, and names the exact lines to cut. Read-only during the audit.
+Scores every `CLAUDE.md` and `.claude/rules` file out of 11, flags stale or duplicated instructions, and names the exact lines to cut. A second skill does the same for the `AGENTS.md` files Codex reads. Read-only during the audit.
 
 [Watch the source video](https://youtu.be/YD4PVx3ygDQ)
 
